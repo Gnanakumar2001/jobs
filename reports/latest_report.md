@@ -1,12 +1,12 @@
 # 📊 Daily Naukri Automation & Job Intelligence Report
-**Date**: December 31, 2026 - 12:04 PM  
+**Date**: January 01, 2027 - 11:08 AM  
 **Candidate**: Gnana Kumar S (SAP ABAP Consultant | Core ABAP | RICEF | CDS Views | OData | ABAP on HANA)
 
 ---
 
 ## 📈 Executive Summary
 
-- **Total Jobs Auto-Applied Today**: `6`
+- **Total Jobs Auto-Applied Today**: `7`
 - **Recommended High-Match External Jobs**: `0`
 - **Profile Status**: `Active Today (Headline Refreshed)`
 
@@ -16,7 +16,7 @@
 - **FastAPI Developer Roles**: 0
 - **Python Developer Roles**: 0
 - **Platform & Full Stack Roles**: 0
-- **Software Engineering Roles**: 6
+- **Software Engineering Roles**: 7
 
 ---
 
@@ -29,13 +29,14 @@
 
 ---
 
-## 🤖 Auto-Applied Naukri Jobs (6)
+## 🤖 Auto-Applied Naukri Jobs (7)
 
 | Time | Job Title | Company | Location | Status | Link |
 | :--- | :--- | :--- | :--- | :---: | :--- |
-| 10:53:34 | SAP ABAP Developer (2-5 Yrs) | Infosys | Bengaluru | `DRY_RUN_APPLIED` | [View 🔗](https://www.naukri.com/job-listings-sap-abap-developer-2-5-yrs-infosys-hyderabad-chennai-bengaluru-2-to-5-years-071226024454) |
-| 10:53:40 | SAP ABAP Consultants | 2Plus Yrs Pune B'lore | White Horse Manpower Consultancy | Bengaluru | `DRY_RUN_APPLIED` | [View 🔗](https://www.naukri.com/job-listings-sap-abap-consultants-2plus-yrs-pune-b-lore-white-horse-manpower-consultancy-pune-bengaluru-2-to-7-years-021226026486) |
-| 10:53:46 | SAP ABAP Developer -PAN INDIA | Infosys | Bengaluru | `DRY_RUN_APPLIED` | [View 🔗](https://www.naukri.com/job-listings-sap-abap-developer-pan-india-infosys-chennai-bengaluru-mumbai-all-areas-2-to-7-years-211226015118) |
-| 10:53:53 | Sap Abap Consultant | Infosys | Bengaluru | `DRY_RUN_APPLIED` | [View 🔗](https://www.naukri.com/job-listings-sap-abap-consultant-infosys-hyderabad-chennai-bengaluru-2-to-7-years-211226002348) |
-| 10:53:58 | Sap Abap Consultant | Infosys | Bengaluru | `DRY_RUN_APPLIED` | [View 🔗](https://www.naukri.com/job-listings-sap-abap-consultant-infosys-hyderabad-chennai-bengaluru-2-to-7-years-201126029549) |
-| 10:56:53 | SAP ABAP Consultant | Highradius | Hyderabad | `DRY_RUN_APPLIED` | [View 🔗](https://www.naukri.com/job-listings-sap-abap-consultant-highradius-hyderabad-2-to-7-years-141226027404) |
+| 11:01:03 | SAP ABAP Developer (2-5 Yrs) | Infosys | Bengaluru | `DRY_RUN_APPLIED` | [View 🔗](https://www.naukri.com/job-listings-sap-abap-developer-2-5-yrs-infosys-hyderabad-chennai-bengaluru-2-to-5-years-071226024454) |
+| 11:01:13 | SAP ABAP Consultants | 2Plus Yrs Pune B'lore | White Horse Manpower Consultancy | Bengaluru | `DRY_RUN_APPLIED` | [View 🔗](https://www.naukri.com/job-listings-sap-abap-consultants-2plus-yrs-pune-b-lore-white-horse-manpower-consultancy-pune-bengaluru-2-to-7-years-021226026486) |
+| 11:01:19 | SAP ABAP Developer -PAN INDIA | Infosys | Bengaluru | `DRY_RUN_APPLIED` | [View 🔗](https://www.naukri.com/job-listings-sap-abap-developer-pan-india-infosys-chennai-bengaluru-mumbai-all-areas-2-to-7-years-211226015118) |
+| 11:01:26 | Sap Abap Consultant | Infosys | Bengaluru | `DRY_RUN_APPLIED` | [View 🔗](https://www.naukri.com/job-listings-sap-abap-consultant-infosys-hyderabad-chennai-bengaluru-2-to-7-years-211226002348) |
+| 11:01:31 | Sap Abap Consultant | Infosys | Bengaluru | `DRY_RUN_APPLIED` | [View 🔗](https://www.naukri.com/job-listings-sap-abap-consultant-infosys-hyderabad-chennai-bengaluru-2-to-7-years-201126029549) |
+| 11:01:47 | SAP ABAP Consultant - Adobe Forms | Forward Eye Technologies | Bengaluru | `DRY_RUN_APPLIED` | [View 🔗](https://www.naukri.com/job-listings-sap-abap-consultant-adobe-forms-forward-eye-technologies-mumbai-bengaluru-delhi-ncr-2-to-4-years-311226917773) |
+| 11:04:26 | SAP ABAP Consultant | Highradius | Hyderabad | `DRY_RUN_APPLIED` | [View 🔗](https://www.naukri.com/job-listings-sap-abap-consultant-highradius-hyderabad-2-to-7-years-141226027404) |
